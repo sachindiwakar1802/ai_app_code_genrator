@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  color: #fff;
+  background-color: var(--primary-bg);
+}
+
+:root {
+  --primary-bg: #09080B;
+  --secondary-bg: #141319;
+  --tertiry-bg: #17171c;
+}
+
+.sp-text {
+  background-image: conic-gradient(at top, #818cf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2rem;
+  font-weight: bold;
+}
